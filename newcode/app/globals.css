@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/* Prevent fixed navbar from overlapping anchor targets */
+html {
+  scroll-padding-top: 80px; /* adjust if navbar height changes */
+  scroll-behavior: smooth;
+}
